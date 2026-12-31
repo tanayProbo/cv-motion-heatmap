@@ -1,12 +1,12 @@
 # cv-motion-heatmap
 
-Exponentially decaying motion accumulator mapped to a thermal LUT.
+Motion dwell heatmap with draggable alert trip-zone and cryo cooling.
 
 Live deployment: https://tanayprobo.github.io/cv-motion-heatmap/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
@@ -34,7 +34,7 @@ python main.py --sim --save-frame output.png --max-frames 30
 
 CLI controls:
 
-- `r`: Clear accumulator
+- `r`: Clear map
 - `f`: Toggle fullscreen
 - `s`: Save snapshot PNG
 - `q` / `Esc`: Quit
